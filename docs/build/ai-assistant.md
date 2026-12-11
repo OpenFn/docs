@@ -8,8 +8,8 @@ build workflows. **Check out
 [this video](https://www.youtube.com/watch?v=3L_cGl9tWRc&ab_channel=OpenFn.org)
 for an introduction on how it works.**
 
-You can use it to draft, proofread and debug job code, diagnose errors, and
-understand the capabilities of the platform.
+You can use it to build and edit workflows, draft, proofread and debug job code,
+diagnose errors, and understand the capabilities of the platform.
 
 :::info Build AI-Driven Workflows on OpenFn
 
@@ -43,13 +43,21 @@ The AI Assistant is a custom multi-agent system. It has access to OpenFn
 documentation and implementation best practices, so it can answer your questions
 in the context of the platform.
 
+Besides answering questions, the Assistant can change your workflow directly:
+adding or removing steps, rewiring paths, editing job code, and changing trigger
+settings. Each reply that changes something shows the steps it touched as a
+diff, and you can revert the change from the Assistant's latest reply if you
+don't want to keep it.
+
 All chat sessions are shared between all users of the project. You can start a
 new chat session at any time, or open an old one.
 
-You can configure whether your workflow code, run logs and input/output data are
-sent to the model. Sharing this context allows the Assistant to give a more
-contextually relevant answer, but consider carefully whether the data is
-confidential or sensitive before sending it.
+The Assistant always reads your workflow, including every step's code, to answer
+questions about it and to make the changes above. With a run open, you can also
+choose to send that run's logs and the shape of its input and output data, using
+the two tickboxes above the message box. Sharing this context allows the
+Assistant to give a more contextually relevant answer, but consider carefully
+whether the data is confidential or sensitive before sending it.
 
 ## A Note on Responsible AI Usage
 
